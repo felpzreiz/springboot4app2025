@@ -1,1 +1,5 @@
+br/gov/sp/fatec/springboot4app2025/repository/UsuarioRepository.class
 br/gov/sp/fatec/springboot4app2025/Springboot4app2025Application.class
+br/gov/sp/fatec/springboot4app2025/entity/Autorizacao.class
+br/gov/sp/fatec/springboot4app2025/entity/Anotacao.class
+br/gov/sp/fatec/springboot4app2025/entity/Usuario.class

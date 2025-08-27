@@ -1,1 +1,5 @@
 /workspaces/springboot4app2025/src/main/java/br/gov/sp/fatec/springboot4app2025/Springboot4app2025Application.java
+/workspaces/springboot4app2025/src/main/java/br/gov/sp/fatec/springboot4app2025/entity/Anotacao.java
+/workspaces/springboot4app2025/src/main/java/br/gov/sp/fatec/springboot4app2025/entity/Autorizacao.java
+/workspaces/springboot4app2025/src/main/java/br/gov/sp/fatec/springboot4app2025/entity/Usuario.java
+/workspaces/springboot4app2025/src/main/java/br/gov/sp/fatec/springboot4app2025/repository/UsuarioRepository.java
